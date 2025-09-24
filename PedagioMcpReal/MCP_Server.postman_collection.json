@@ -1,0 +1,85 @@
+{
+  "info": {
+    "name": "MCP Server",
+    "_postman_id": "c2a1f0c1-9b56-4bb5-81db-51f6e6db4f1d",
+    "description": "Coleção para testar o servidor MCP via HTTP e WebSocket",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "HTTP - Query Pedágios",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer changeme-123456",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"method\": \"mcp.query\",\n  \"params\": {\n    \"text\": \"Quais pedágios existem na BR-101?\",\n    \"contextId\": null,\n    \"stream\": false\n  },\n  \"id\": \"{{$guid}}\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:52101/rpc",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "52101",
+          "path": [
+            "rpc"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WS - Query Pedágios",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "pm.environment.set(\"ws_request\", JSON.stringify({",
+              "  jsonrpc: \"2.0\",",
+              "  method: \"mcp.query\",",
+              "  params: { text: \"Quais pedágios existem na BR-101?\", contextId: null },",
+              "  id: pm.variables.replaceIn(\"{{$guid}}\")",
+              "}));"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "url": "ws://localhost:52101/ws",
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer changeme-123456",
+            "type": "text"
+          }
+        ],
+        "description": "Conecta via WebSocket no servidor MCP e envia a query"
+      },
+      "protocolProfileBehavior": {
+        "websocket": {
+          "messages": [
+            {
+              "content": "{{ws_request}}",
+              "direction": "outgoing"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Novo Perfil",
+    "Projects": [
+      {
+        "Path": "Pedagio.Mcp.Server\\Pedagio.Mcp.Server.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Pedagio.Mcp.Client\\Pedagio.Mcp.Client.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

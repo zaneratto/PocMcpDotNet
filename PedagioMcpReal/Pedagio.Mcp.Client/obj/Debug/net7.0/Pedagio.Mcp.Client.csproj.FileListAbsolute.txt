@@ -1,0 +1,14 @@
+C:\Projeto pessoal\PedagioMcpReal\Pedagio.Mcp.Client\bin\Debug\net7.0\Pedagio.Mcp.Client.exe
+C:\Projeto pessoal\PedagioMcpReal\Pedagio.Mcp.Client\bin\Debug\net7.0\Pedagio.Mcp.Client.deps.json
+C:\Projeto pessoal\PedagioMcpReal\Pedagio.Mcp.Client\bin\Debug\net7.0\Pedagio.Mcp.Client.runtimeconfig.json
+C:\Projeto pessoal\PedagioMcpReal\Pedagio.Mcp.Client\bin\Debug\net7.0\Pedagio.Mcp.Client.dll
+C:\Projeto pessoal\PedagioMcpReal\Pedagio.Mcp.Client\bin\Debug\net7.0\Pedagio.Mcp.Client.pdb
+C:\Projeto pessoal\PedagioMcpReal\Pedagio.Mcp.Client\obj\Debug\net7.0\Pedagio.Mcp.Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projeto pessoal\PedagioMcpReal\Pedagio.Mcp.Client\obj\Debug\net7.0\Pedagio.Mcp.Client.AssemblyInfoInputs.cache
+C:\Projeto pessoal\PedagioMcpReal\Pedagio.Mcp.Client\obj\Debug\net7.0\Pedagio.Mcp.Client.AssemblyInfo.cs
+C:\Projeto pessoal\PedagioMcpReal\Pedagio.Mcp.Client\obj\Debug\net7.0\Pedagio.Mcp.Client.csproj.CoreCompileInputs.cache
+C:\Projeto pessoal\PedagioMcpReal\Pedagio.Mcp.Client\obj\Debug\net7.0\Pedagio.Mcp.Client.dll
+C:\Projeto pessoal\PedagioMcpReal\Pedagio.Mcp.Client\obj\Debug\net7.0\refint\Pedagio.Mcp.Client.dll
+C:\Projeto pessoal\PedagioMcpReal\Pedagio.Mcp.Client\obj\Debug\net7.0\Pedagio.Mcp.Client.pdb
+C:\Projeto pessoal\PedagioMcpReal\Pedagio.Mcp.Client\obj\Debug\net7.0\Pedagio.Mcp.Client.genruntimeconfig.cache
+C:\Projeto pessoal\PedagioMcpReal\Pedagio.Mcp.Client\obj\Debug\net7.0\ref\Pedagio.Mcp.Client.dll

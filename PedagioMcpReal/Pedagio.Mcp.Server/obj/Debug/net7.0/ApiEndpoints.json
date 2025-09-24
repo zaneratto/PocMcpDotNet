@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "McpController",
+    "Method": "Post",
+    "RelativePath": "rpc",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Pedagio.Mcp.Server.Models.JsonRpcRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
